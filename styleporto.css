@@ -1,0 +1,411 @@
+/* ==============================
+   Google Font
+=================================*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Merriweather",serif;
+    background:#eef3fb;
+    color:#1f2937;
+    line-height:1.7;
+}
+
+/* ==============================
+Container
+=================================*/
+
+.container{
+    width:min(1200px,92%);
+    margin:auto;
+    padding:40px 0 60px;
+}
+
+/* ==============================
+Section
+=================================*/
+
+section{
+    margin-bottom:45px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#1e3a8a;
+    font-size:2rem;
+    position:relative;
+}
+
+section h2::after{
+    content:"";
+    width:70px;
+    height:4px;
+    background:#2563eb;
+    display:block;
+    margin:12px auto;
+    border-radius:50px;
+}
+
+/* ==============================
+Hero
+=================================*/
+
+.hero{
+    background:linear-gradient(135deg,#1e3a8a,#2563eb);
+    color:white;
+    padding:55px 40px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 20px 40px rgba(37,99,235,.25);
+}
+
+.profile-img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid rgba(255,255,255,.4);
+    margin-bottom:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:8px;
+}
+
+.hero h2{
+    color:#dbeafe;
+    font-weight:400;
+    margin-bottom:25px;
+}
+
+.hero h2::after{
+    display:none;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:1.05rem;
+    margin-bottom:30px;
+}
+
+/* ==============================
+Resume Button
+=================================*/
+
+.resume-btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    background:white;
+    color:#2563eb;
+    padding:14px 30px;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.35s;
+    margin-bottom:35px;
+}
+
+.resume-btn:hover{
+    background:#dbeafe;
+    transform:translateY(-3px);
+}
+
+/* ==============================
+Contact
+=================================*/
+
+.contact{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.contact div{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(8px);
+    padding:12px 18px;
+    border-radius:50px;
+}
+
+.contact i{
+    font-size:18px;
+}
+
+/* ==============================
+Cards
+=================================*/
+
+.card{
+    background:white;
+    padding:28px;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#555;
+}
+
+.card img{
+    width:100%;
+    border-radius:12px;
+}
+
+/* ==============================
+Projects
+=================================*/
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card a{
+    display:inline-block;
+    margin-top:18px;
+    text-decoration:none;
+    color:white;
+    background:#2563eb;
+    padding:10px 22px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.card a:hover{
+    background:#1d4ed8;
+}
+
+/* ==============================
+Skills
+=================================*/
+
+.skill-box{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill-box span{
+    background:white;
+    padding:14px 22px;
+    border-radius:50px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    font-weight:bold;
+    transition:.3s;
+}
+
+.skill-box span:hover{
+    background:#2563eb;
+    color:white;
+    transform:translateY(-5px);
+}
+
+/* ==============================
+Soft Skills
+=================================*/
+
+.skills ul{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    list-style:none;
+}
+
+.skills li{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.skills li:hover{
+    background:#2563eb;
+    color:white;
+    transform:translateY(-6px);
+}
+
+/* ==============================
+Power BI
+=================================*/
+
+.power-card{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+}
+
+.power-card img{
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+/* ==============================
+Education
+=================================*/
+
+.education .card{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+}
+
+/* ==============================
+Achievements
+=================================*/
+
+.achievements .project-grid .card{
+    text-align:center;
+}
+
+.achievements img{
+    height:220px;
+    object-fit:cover;
+}
+
+/* ==============================
+Footer
+=================================*/
+
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+    color:#666;
+    border-top:1px solid #ddd;
+}
+
+/* ==============================
+Scrollbar
+=================================*/
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#dbeafe;
+}
+
+/* ==============================
+Responsive
+=================================*/
+
+@media(max-width:992px){
+
+.hero{
+    padding:45px 25px;
+}
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+}
+
+@media(max-width:768px){
+
+.container{
+    width:94%;
+}
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+.hero h2{
+    font-size:1.3rem;
+}
+
+.contact{
+    flex-direction:column;
+    align-items:center;
+}
+
+.project-grid{
+    grid-template-columns:1fr;
+}
+
+.skills ul{
+    grid-template-columns:1fr;
+}
+
+.skill-box{
+    justify-content:center;
+}
+
+}
+
+@media(max-width:480px){
+
+.hero{
+    padding:35px 20px;
+}
+
+.profile-img{
+    width:130px;
+    height:130px;
+}
+
+.hero h1{
+    font-size:1.8rem;
+}
+
+.hero p{
+    font-size:.95rem;
+}
+
+.resume-btn{
+    width:100%;
+    justify-content:center;
+}
+
+.contact div{
+    width:100%;
+    justify-content:center;
+}
+
+section h2{
+    font-size:1.6rem;
+}
+
+.card{
+    padding:20px;
+}
+
+}
